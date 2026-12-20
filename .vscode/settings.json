@@ -4,6 +4,7 @@
         "--background-index",
         "--clang-tidy",
         "--completion-style=detailed",
+        "--compile-commands-dir=build",
         "--header-insertion=never"
     ],
     "editor.formatOnSave": true,
@@ -12,5 +13,5 @@
     },
     "[cpp]": {
         "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd"
-    }
+    },
 }
